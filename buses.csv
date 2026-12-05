@@ -1,0 +1,15 @@
+From,To,Departure,Bus_Type,Boarding_Point,Duration,Fare_INR,Frequency
+Sangli,Miraj,08:00 AM,City Shuttle,Sangli ST Stand,25 mins,20,Every 15 mins
+Sangli,Miraj,09:15 AM,City Shuttle,Vishrambag Chowk,20 mins,20,Every 15 mins
+Sangli,Kolhapur,07:30 AM,MSRTC Express,Sangli ST Stand,1 hr 15 mins,85,Every 30 mins
+Sangli,Kolhapur,10:00 AM,Non-Stop Shuttle,Vishrambag Stop,1 hr 05 mins,95,Every 30 mins
+Sangli,Kolhapur,05:30 PM,MSRTC Express,Sangli ST Stand,1 hr 20 mins,85,Every 30 mins
+Sangli,Ichalkaranji,08:30 AM,MSRTC Ordinary,Sangli ST Stand,1 hr 00 mins,60,Every 45 mins
+Sangli,Ichalkaranji,02:00 PM,MSRTC Express,Sangli ST Stand,55 mins,65,Every 45 mins
+Sangli,Pune,06:00 AM,Shivneri AC,Sangli ST Stand,5 hrs 00 mins,580,Scheduled
+Sangli,Pune,11:30 AM,Hirkani Semi-Luxury,Sangli ST Stand,5 hrs 30 mins,420,Scheduled
+Sangli,Pune,10:30 PM,Private AC Sleeper,Vishrambag Circle,5 hrs 15 mins,650,Scheduled
+Sangli,Mumbai,07:00 AM,Shivshahi AC,Sangli ST Stand,8 hrs 30 mins,890,Scheduled
+Sangli,Mumbai,09:00 PM,Private AC Sleeper,Sangli ST Stand,8 hrs 00 mins,1100,Scheduled
+Kolhapur,Sangli,08:30 AM,Non-Stop Shuttle,Kolhapur CBS,1 hr 10 mins,95,Every 30 mins
+Pune,Sangli,04:00 PM,Shivneri AC,Swargate Pune,5 hrs 10 mins,580,Scheduled

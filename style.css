@@ -1,0 +1,326 @@
+/* =========================================================
+   SahaPravas — Base Component & Layout Styles (style.css)
+   ========================================================= */
+
+/* Layout Spacing & Clean Top Header */
+.block-container {
+  padding-top: 2.6rem !important;
+  padding-bottom: 2.5rem !important;
+  max-width: 1180px !important;
+}
+
+[data-testid="stHeader"] {
+  background: transparent !important;
+  pointer-events: none;
+}
+
+[data-testid="stHeader"] button,
+[data-testid="stHeader"] [data-testid="stSidebarCollapsedControl"] {
+  pointer-events: auto !important;
+}
+
+/* Brand Header & Footer Circular Logos */
+.brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-logo-img,
+.hero-logo-img,
+.footer-logo-img {
+  border-radius: 50%;
+  object-fit: contain;
+  padding: 2px;
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.16);
+  background: #FFFFFF;
+}
+
+.brand-name {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.brand-tag {
+  font-size: 0.78rem;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+/* Attached Custom Hero Banner */
+.hero-banner-wrapper {
+  position: relative;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 0.65rem 0 1.35rem 0;
+  box-shadow: 0 12px 28px rgba(11, 37, 69, 0.18);
+  background: #0B2545;
+}
+
+.hero-banner-img {
+  width: 100%;
+  height: 330px;
+  display: block;
+  object-fit: cover;
+  object-position: center 64%;
+}
+
+@media (max-width: 768px) {
+  .hero-banner-img {
+    height: 200px;
+    object-position: center 60%;
+  }
+}
+
+.hero-welcome-pill {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: rgba(11, 37, 69, 0.88);
+  backdrop-filter: blur(6px);
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  border: 1px solid rgba(249, 115, 22, 0.75);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Fallback Scenic Illustrated Hero Banner */
+.hero-scenic {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  padding: 1.65rem 1.85rem;
+  margin: 0.65rem 0 1.35rem 0;
+  background: linear-gradient(115deg, #0B2545 0%, #163A6B 58%, #0E7490 100%);
+  box-shadow: 0 12px 28px rgba(11, 37, 69, 0.18);
+}
+
+.hero-scenic-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-scenic-title {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #FFFFFF !important;
+  line-height: 1.2;
+  margin-bottom: 0.35rem;
+}
+
+.hero-scenic-sub,
+.hero-scenic p {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.92) !important;
+  margin: 0 !important;
+  line-height: 1.45;
+}
+
+.hero-scenic-art {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 54%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Branded Sidebar Header Card */
+.sidebar-brand-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0.9rem 1rem;
+  border-radius: 16px;
+  background: linear-gradient(115deg, #0B2545 0%, #163A6B 58%, #0E7490 100%);
+  color: #FFFFFF !important;
+  box-shadow: 0 8px 20px rgba(11, 37, 69, 0.2);
+  margin-bottom: 1rem;
+}
+
+.sidebar-brand-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #FFFFFF !important;
+  line-height: 1.15;
+}
+
+.sidebar-brand-sub {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.9) !important;
+  margin-top: 2px;
+}
+
+.sidebar-section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0.35rem 0 0.5rem 0.2rem;
+}
+
+section[data-testid="stSidebar"] div.stButton > button {
+  justify-content: flex-start !important;
+  text-align: left !important;
+  padding: 0.62rem 0.9rem !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+}
+
+/* Status Pills & Badges */
+.pill-badge {
+  display: inline-block;
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-right: 0.35rem;
+  margin-bottom: 0.25rem;
+  border: 1px solid transparent;
+}
+
+.pill-bike {
+  background: #ECFDF5;
+  color: #047857;
+  border-color: #A7F3D0;
+}
+
+.pill-car {
+  background: #EFF6FF;
+  color: #1D4ED8;
+  border-color: #BFDBFE;
+}
+
+.pill-verified {
+  background: #F0F9FF;
+  color: #0369A1;
+  border-color: #BAE6FD;
+}
+
+.pill-student {
+  background: #FFF7ED;
+  color: #C2410C;
+  border-color: #FED7AA;
+}
+
+.pill-courier {
+  background: #FAF5FF;
+  color: #7E22CE;
+  border-color: #E9D5FF;
+}
+
+.pill-seats {
+  background: #ECFDF5;
+  color: #047857;
+  border-color: #A7F3D0;
+}
+
+.pill-seats-low {
+  background: #FEF2F2;
+  color: #B91C1C;
+  border-color: #FECACA;
+}
+
+/* Live GPS Indicator */
+.live-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #ECFDF5;
+  color: #047857;
+  padding: 0.22rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10B981;
+  animation: pulseDot 1.4s infinite;
+}
+
+@keyframes pulseDot {
+  0% { opacity: 1; transform: scale(0.95); }
+  50% { opacity: 0.45; transform: scale(1.25); }
+  100% { opacity: 1; transform: scale(0.95); }
+}
+
+/* Info & Policy Banners */
+.bus-cap-banner {
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  color: #1E40AF;
+  padding: 0.65rem 0.95rem;
+  border-radius: 12px;
+  font-size: 0.86rem;
+  margin: 0.45rem 0 0.85rem 0;
+}
+
+.terms-warning-box {
+  background: #FFF7ED;
+  border: 1px solid #FED7AA;
+  color: #9A3412;
+  padding: 0.65rem 0.9rem;
+  border-radius: 12px;
+  font-size: 0.83rem;
+  margin: 0.5rem 0;
+}
+
+/* Primary Buttons (Brand Orange + Crisp White Font) */
+#root div.stButton > button[kind="primary"],
+#root button[data-testid="stBaseButton-primary"],
+#root button[data-testid="stBaseButton-primaryFormSubmit"],
+html body div.stButton > button[kind="primary"],
+html body button[data-testid="stBaseButton-primary"],
+html body button[data-testid="stBaseButton-primaryFormSubmit"] {
+  background-color: #F97316 !important;
+  border-color: #F97316 !important;
+  color: #FFFFFF !important;
+  border-radius: 12px !important;
+  font-weight: 700 !important;
+}
+
+#root div.stButton > button[kind="primary"] p,
+#root button[data-testid="stBaseButton-primary"] p,
+#root button[data-testid="stBaseButton-primaryFormSubmit"] p,
+html body div.stButton > button[kind="primary"] p,
+html body button[data-testid="stBaseButton-primary"] p,
+html body button[data-testid="stBaseButton-primaryFormSubmit"] p {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+
+#root div.stButton > button[kind="primary"]:hover,
+#root button[data-testid="stBaseButton-primary"]:hover,
+#root button[data-testid="stBaseButton-primaryFormSubmit"]:hover,
+html body div.stButton > button[kind="primary"]:hover,
+html body button[data-testid="stBaseButton-primary"]:hover,
+html body button[data-testid="stBaseButton-primaryFormSubmit"]:hover {
+  background-color: #EA580C !important;
+  border-color: #EA580C !important;
+  color: #FFFFFF !important;
+}
+
+/* Rounded Cards & Buttons */
+[data-testid="stVerticalBlockBorderWrapper"] {
+  border-radius: 16px !important;
+}
+
+div.stButton > button,
+.stLinkButton > a {
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+}
